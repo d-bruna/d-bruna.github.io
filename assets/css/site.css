@@ -45,7 +45,7 @@ h1{font-weight:600;font-size:clamp(38px,5.6vw,72px);line-height:1.04;letter-spac
 .principle{margin-top:28px;padding-left:18px;border-left:3px solid var(--accent);color:var(--soft);max-width:30em}
 .principle em{color:var(--ink);font-style:italic}
 .who{border:1px solid var(--rule);background:var(--card);padding:20px;margin-top:6px}
-.portrait{display:block;width:100%;height:auto;aspect-ratio:1/1;image-rendering:pixelated;border:1px solid var(--rule);background:var(--bg)}
+.portrait{display:block;width:100%;height:auto;aspect-ratio:1/1;image-rendering:pixelated;border:1px solid var(--rule);background:transparent}
 .who dl{margin-top:16px;font-size:15px;line-height:1.45}
 .who dt{font-family:var(--mono);font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--mute);margin-top:12px}
 .who dd{color:var(--ink)}
